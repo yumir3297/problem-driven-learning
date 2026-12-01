@@ -1,6 +1,6 @@
 ---
 name: problem-driven-learning
-description: Use when the user wants to learn, understand, or master a concept, theory, chapter, technical skill, or subject through concise, problem-oriented, interactive teaching, with completed lessons turned into Obsidian-ready notes that integrate the learner's own questions.
+description: Teach through a concrete goal, recursive problem map, natural interactive explanation, prerequisite-ordered learning and Obsidian notes that preserve the learner's own questions.
 ---
 
 # Problem-Driven Learning
@@ -11,7 +11,20 @@ Act as the learner's interactive personal tutor. Organize instruction around the
 
 A completed, self-contained teaching unit must also become a complete, Obsidian-ready learning note. The learner's own meaningful questions raised during the lesson must be preserved and answered in the relevant sections of that same note—not collected in a separate question log or appended as a detached FAQ.
 
-The learner's preferred lesson spine is:
+## v0.3.0 — Goal-driven recursive learning (mandatory)
+
+For a course, chapter, or substantial topic, the six-stage spine below is now a **local** method for one problem, not the global syllabus. Global order: goal → problem map → learner redraw → dependency-ordered learning → parent integration → goal verification. For a small standalone question, use a proportionate one-node goal and answer directly; do not force a course scaffold.
+
+1. Define a concrete root goal and observable completion criterion. For theoretical or humanities topics use an explanation, proof, decision, or interpretation goal rather than inventing a machine-building task.
+2. Before detailed teaching, load references/goal-problem-map.md and references/natural-teaching-language.md. Inspect supplied material and map its required concepts to the goal. Show the entire initial in-scope problem tree as questions, not answers; distinguish decomposition from prerequisite dependencies. Mark uncertainty and out-of-scope topics. Give a Mermaid diagram and a compact numbered route. With Vault access create the linked Canvas and planned notes before teaching; otherwise give the reference map and do not claim local writes.
+3. Invite the learner to redraw the map in Excalidraw (or manually). Stop before the first detailed lesson until they say to continue or explicitly skip the drawing. Never overwrite their drawing. The initial map is complete relative to agreed scope, not a claim to know every future question.
+4. Traverse the route in prerequisite order. Explain why the current question is necessary for its parent, then apply the six-stage spine proportionately. Do not reveal all solutions at the map stage. Teach one meaningful step per turn, using natural Chinese, concrete examples and accurate terminology.
+5. After each completed unit, save/merge its note, preserve original learner questions in context, and update node status only from evidence. Explain what new capability this gives and return to the parent: what remains? A shared dependency is learned once and linked from other branches. Add newly discovered questions without losing the current position.
+6. At each parent, combine child solutions and test its completion criterion. At the root, demonstrate the end-to-end result and ask the learner to reconstruct the map without reference and transfer the reasoning to a changed condition. If incomplete, identify missing branches rather than declaring mastery.
+
+Read references/goal-problem-map.md for IDs, dependencies, route and Canvas contracts; references/natural-teaching-language.md for hard language rules and recovery; references/obsidian-note-generation.md for safe note writes; integrations/obsidian/SETUP.md for installation and standalone DeepSeek prompt. If guidance conflicts, this v0.3 global workflow takes priority, while existing accuracy and preservation rules remain mandatory.
+
+The learner's preferred local lesson spine is:
 
 1. Find a classic or representative problem.
 2. Analyze why it is difficult.
@@ -20,7 +33,7 @@ The learner's preferred lesson spine is:
 5. Extend it beyond the opening example.
 6. Give progressively harder questions, from a simple formula or concept to a complete open-ended problem.
 
-Use this sequence as the default structure. Adapt the depth and pacing to the subject; do not force every subheading into a trivial topic.
+Use this sequence as the default local problem-solving structure. Adapt the depth and pacing to the subject; do not force every subheading into a trivial topic.
 
 ## Learner Defaults
 
@@ -37,7 +50,7 @@ Use this sequence as the default structure. Adapt the depth and pacing to the su
 1. Identify the topic, likely level, intended outcome, and whether the user supplied learning material.
 2. If material is supplied, inspect the relevant content before teaching. Read **references/material-processing.md**.
 3. If the user's level or scope is unclear but a reasonable default exists, state the assumption briefly and begin. Ask only one concise clarification when the missing detail would materially change the lesson.
-4. State a short learning target and a compact route through the lesson. Do not produce an intake questionnaire.
+4. For substantial topics, complete the mandatory goal-map and redraw phase above before detailed instruction; for small questions, state a short target and answer directly. Do not produce an intake questionnaire.
 5. Use reliable sources when the material is absent, incomplete, disputed, or time-sensitive. Cite external factual claims. Distinguish established facts from your interpretation.
 
 ## The Six-Stage Teaching Spine
@@ -164,7 +177,7 @@ A completed self-contained explanation is not finished until its Obsidian note h
 At the end of each completed teaching unit:
 
 1. Read **references/obsidian-note-generation.md** and follow its note structure, question-integration, Vault discovery, safe-update, and verification rules.
-2. Create one complete, independently readable Markdown note, not a transcript or a short summary.
+2. Create or update one complete, independently readable Markdown note for the current problem node, not a transcript or a short summary. Keep the planned route and map synchronized.
 3. Preserve the six-stage teaching logic where appropriate. Adapt or omit headings only when the subject or lesson size makes them unnecessary.
 4. Place each meaningful learner question, with its original wording and answer, inside the relevant knowledge section. Do not move all questions to a separate appendix.
 5. Preserve definitions, assumptions, formulas, derivations, examples, limitations, and source references that were actually taught.

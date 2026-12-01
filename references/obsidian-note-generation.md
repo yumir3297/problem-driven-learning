@@ -6,6 +6,12 @@ Turn each completed teaching unit into a complete, independently readable Markdo
 
 The note must preserve the six-stage problem-driven logic where useful and integrate the learner's own substantive questions into the relevant sections. It must not become a raw transcript, a short summary, a separate question log, or a detached FAQ.
 
+## v0.3 subject-level organization (takes precedence for multi-unit topics)
+
+Use references/goal-problem-map.md as the canonical route contract. Create a new subject folder under the user's existing learning directory (default 学习笔记/<subject>/) only when a Vault is actually identified. Preserve old notes; no automatic migration. Use numbered branch folders (01, 02...) and zero-padded leaf prefixes (010, 020...), name notes as questions, branch overview 000 and integration 990. Root overview 00 学习总览.md links to all units in actual prerequisite order; 00 问题地图.canvas is the AI reference map. _learning-map.json stores stable IDs, paths, dependencies and statuses. Use Obsidian filename ascending order; explicit previous/parent/next links take priority across branches. A planned stub has metadata status: planned and only question, purpose, acceptance and navigation; never label it a completed note. On unit completion merge full content into its stub and update map state. Preserve user drawing separately (create it through Excalidraw UI). 
+
+Add properties problem_id, parent_id, status, route_order to new nodes. Use full Vault-relative wikilinks with aliases where useful. Put navigation at top: 上一题 / 父问题 / 下一题 (omit nonexistent links). Include current purpose, prerequisites, exact obstacle, solution, gained capability, remaining parent blockers. Preserve original learner questions as in §3 below. At parent integration link to children and show how they work together. Existing single-concept notes retain their established location and link to the map rather than being moved. If no Vault access, provide map/note content and state explicitly what remains unsaved.
+
 ## 1. When to create or update a note
 
 Create or update a note when:

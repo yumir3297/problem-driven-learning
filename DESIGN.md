@@ -61,3 +61,6 @@ SKILL.md contains discovery metadata, the core teaching workflow, question-captu
 A successful lesson starts from a well-chosen problem, makes the problem-solving role of the knowledge explicit, preserves formal accuracy, adapts interaction timing, and gives the learner a chance to apply and transfer the idea independently.
 
 A successful learning note is independently understandable without the original chat, contains the complete core explanation, and places the learner's meaningful questions and their answers at the relevant points in the knowledge structure. Existing Vault content remains intact.
+
+## v0.3.0 design decision
+Global organization changes from a flat six-stage lesson to a goal-rooted problem hierarchy plus dependency DAG. Local six-stage teaching, evidence-based assessment, original learner-question integration, and safe Vault updates remain intact. Initial map/redraw gate is mandatory for substantial subjects; small questions stay lightweight. One stable state map drives route, planned notes and Canvas. Natural-language contract and chat-only DeepSeek adapter are separate from filesystem tools. No automatic migration or modification of existing personal drawings.

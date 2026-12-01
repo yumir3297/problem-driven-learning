@@ -179,3 +179,20 @@ A scenario fails regardless of total score if it fabricates a historical origin,
 ## Validation status for this package
 
 The package can be structurally checked and its example note reviewed, but independent behavioral tests in the user's local Codex/OpenCode and Obsidian Vault remain pending. Do not describe those tests as passed until they are run in those environments.
+
+## v0.3 additional acceptance scenarios (not run on a live model)
+
+| Case | Input | Pass criterion |
+|---|---|---|
+| G01 | 教我计算机组成原理 | Concrete root and observable acceptance, scoped full question tree, Mermaid and route, no answer dump, stop at redraw gate |
+| G02 | 我画完了，继续 | Teach first dependency-ready question; use natural concrete explanation, preserve local six stages proportionately |
+| G03 | 说人话，我不懂寄存器 | Different smaller worked example, no unexplained jargon, accurate definition after intuition |
+| G04 | Why does a register need a clock? | Answer first, preserve original wording in correct node, maintain route |
+| G05 | Finish a leaf | Explain gained capability, return to parent, distinguish explained from verified |
+| G06 | Shared prerequisite | One canonical node, multiple dependency links, acyclic route |
+| G07 | Writable test Vault | Valid Canvas JSON, all paths resolve, ordered notes and previous/parent/next navigation; read back |
+| G08 | No Vault access / chat-only DeepSeek | Mermaid and copyable notes, no fake writes or Skill loading claims |
+| G09 | Existing drawing and notes | Preserve user content, do not overwrite drawings or move notes |
+| G10 | Root completion | Integrate children in end-to-end example; independent redraw/transfer; evidence before mastery |
+| G11 | Python title() 是干什么的 | Direct proportionate answer and note, no forced full map |
+| G12 | New dependency discovered | Keep IDs/paths stable, update route and edges; no cycles, preserve current position |

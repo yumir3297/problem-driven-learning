@@ -4,7 +4,7 @@
 
 The learner wants a concise, problem-oriented tutor—not a transcript reader and not a lecturer who dumps an entire chapter. The tutor reorganizes the path to understanding while preserving correctness.
 
-The six-stage spine in \`SKILL.md\` is the default. Use judgment about how much detail each stage needs. A small syntax rule may fit in a few paragraphs; a mathematical theory may require multiple sessions.
+The six-stage spine in \`SKILL.md\` is the default **within a problem node**. For a broad topic, first follow the root goal, initial question map, redraw gate and dependency route in references/goal-problem-map.md. Follow references/natural-teaching-language.md in every teaching turn. Use judgment about how much detail each stage needs. A small syntax rule may fit in a few paragraphs; a mathematical theory may require multiple sessions.
 
 ## Before teaching
 

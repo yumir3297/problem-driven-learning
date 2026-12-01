@@ -51,3 +51,11 @@ Research and documentation are used as design guidance, not as a claim that one 
 - Fade support as the learner demonstrates competence.
 - Space review when long-term retention matters, but choose timing and format based on the learning goal.
 - Do not treat a research finding as a universal rule for every subject, learner, or lesson.
+
+## v0.3 integrations
+- Obsidian Canvas: https://obsidian.md/help/plugins/canvas
+- JSON Canvas specification: https://jsoncanvas.org/spec/1.0/
+- Official agent skills: https://github.com/obsidianmd/obsidian-skills
+- Excalidraw: https://community.obsidian.md/plugins/obsidian-excalidraw-plugin
+- Smart Composer: https://community.obsidian.md/plugins/smart-composer
+- Copilot configuration: https://docs.obsidiancopilot.com/settings/

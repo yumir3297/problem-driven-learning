@@ -32,3 +32,6 @@ This repository authoring environment can update GitHub content but does not exp
 4. Inspect the actual generated note in Obsidian.
 5. Fix only demonstrated failures, then rerun the same cases.
 6. Record real test evidence here; do not mark unexecuted tests as passed.
+
+## v0.3.0 validation status
+Added G01–G12 acceptance scenarios, canonical problem-map contract, example Vault fixture and standalone prompt. Static fixture checks cover unique IDs, parent and dependency links, acyclic prerequisite order, file paths and Canvas edges. Runtime testing remains pending: actual Codex/OpenCode discovery, real DeepSeek behavior, plugin prompt injection, Obsidian Canvas rendering, safe merging, Excalidraw redraw and independent learner assessment. Do not treat this specification as evidence of model compliance. Existing v0.2 runtime cases remain pending.

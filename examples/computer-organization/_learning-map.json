@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "goal": "如何制造一台能执行简单程序的计算机？",
+  "acceptance": "从输入执行加法并保存输出结果",
+  "scope": "最小教学模型；不含现代性能优化等扩展",
+  "current_id": "Q1.1",
+  "nodes": [
+    {
+      "id": "Q0",
+      "parent": null,
+      "question": "如何制造一台能执行简单程序的计算机？",
+      "depends_on": [],
+      "order": 0,
+      "note": "examples/computer-organization/00 学习总览.md",
+      "acceptance": "从输入执行加法并保存输出结果",
+      "status": "planned"
+    },
+    {
+      "id": "Q1",
+      "parent": "Q0",
+      "question": "如何进行计算？",
+      "depends_on": [],
+      "order": 10,
+      "note": "examples/computer-organization/01 计算/000 如何进行计算.md",
+      "acceptance": "能完成二进制加法",
+      "status": "planned"
+    },
+    {
+      "id": "Q1.1",
+      "parent": "Q1",
+      "question": "如何表示数字？",
+      "depends_on": [],
+      "order": 20,
+      "note": "examples/computer-organization/01 计算/010 如何表示数字.md",
+      "acceptance": "解释位与二进制数",
+      "status": "planned"
+    },
+    {
+      "id": "Q1.2",
+      "parent": "Q1",
+      "question": "如何实现加法？",
+      "depends_on": [
+        "Q1.1"
+      ],
+      "order": 30,
+      "note": "examples/computer-organization/01 计算/020 如何实现加法.md",
+      "acceptance": "用逻辑门推演一位加法和进位",
+      "status": "planned"
+    },
+    {
+      "id": "Q2",
+      "parent": "Q0",
+      "question": "如何存储信息？",
+      "depends_on": [],
+      "order": 40,
+      "note": "examples/computer-organization/02 存储/000 如何存储信息.md",
+      "acceptance": "能读写并保存数据",
+      "status": "planned"
+    },
+    {
+      "id": "Q2.1",
+      "parent": "Q2",
+      "question": "如何保存一个 bit？",
+      "depends_on": [
+        "Q1.1"
+      ],
+      "order": 50,
+      "note": "examples/computer-organization/02 存储/010 如何保存一个 bit.md",
+      "acceptance": "解释状态保持与更新",
+      "status": "planned"
+    },
+    {
+      "id": "Q2.2",
+      "parent": "Q2",
+      "question": "如何组织和寻址存储？",
+      "depends_on": [
+        "Q2.1"
+      ],
+      "order": 60,
+      "note": "examples/computer-organization/02 存储/020 如何组织和寻址存储.md",
+      "acceptance": "由地址定位并读写数据",
+      "status": "planned"
+    },
+    {
+      "id": "Q3",
+      "parent": "Q0",
+      "question": "如何控制指令执行？",
+      "depends_on": [],
+      "order": 70,
+      "note": "examples/computer-organization/03 控制/000 如何控制指令执行.md",
+      "acceptance": "完成取指译码执行",
+      "status": "planned"
+    },
+    {
+      "id": "Q3.1",
+      "parent": "Q3",
+      "question": "如何表示并执行指令？",
+      "depends_on": [
+        "Q1.2",
+        "Q2.2"
+      ],
+      "order": 80,
+      "note": "examples/computer-organization/03 控制/010 如何表示并执行指令.md",
+      "acceptance": "追踪一条简单加法指令",
+      "status": "planned"
+    },
+    {
+      "id": "Q4",
+      "parent": "Q0",
+      "question": "如何与外部交互？",
+      "depends_on": [],
+      "order": 90,
+      "note": "examples/computer-organization/04 输入输出/000 如何与外部交互.md",
+      "acceptance": "读入操作数并输出结果",
+      "status": "planned"
+    },
+    {
+      "id": "Q4.1",
+      "parent": "Q4",
+      "question": "如何输入和输出数据？",
+      "depends_on": [
+        "Q3.1"
+      ],
+      "order": 100,
+      "note": "examples/computer-organization/04 输入输出/010 如何输入和输出数据.md",
+      "acceptance": "解释简单输入输出路径",
+      "status": "planned"
+    }
+  ]
+}

@@ -2,6 +2,16 @@
 
 A personal, problem-driven, interactive teaching skill for Codex and OpenCode. Completed teaching units are turned into complete Obsidian-ready learning notes, with the learner's own questions integrated into the relevant sections.
 
+## v0.3.0 — Goal-driven recursive learning
+
+Start from a concrete goal and show a complete scoped problem tree **before** teaching. Redraw it in Excalidraw, then learn one prerequisite-ordered problem at a time. Each completed node becomes a linked Obsidian note; combine solutions at each parent and finally verify the goal. The original six-stage method is retained within each node. Natural Chinese explanation is mandatory, with a standalone prompt for DeepSeek chat plugins.
+
+- [Obsidian + DeepSeek installation](integrations/obsidian/SETUP.md)
+- [Copyable DeepSeek system prompt](integrations/obsidian/deepseek-system-prompt.md)
+- [Goal map and Canvas contract](references/goal-problem-map.md)
+- [Natural teaching language](references/natural-teaching-language.md)
+- [Computer organization example](examples/computer-organization/00%20学习总览.md)
+
 ## What it does
 
 - Starts from a classic or representative problem.
@@ -55,7 +65,7 @@ If Git is not installed, download the repository archive from the GitHub Code �
 
 In a new Codex or OpenCode conversation, ask the agent to use problem-driven-learning and state what you want to learn. For example:
 
-> 请使用 problem-driven-learning 教我 DQN。我会提供教材，请先分析教材，再从一个经典问题开始，按互动式教学带我学会。每完成一个知识单元，请把完整讲解整理成 Obsidian 笔记，并把我提出的疑问放到对应知识章节。
+> 请使用 problem-driven-learning 教我 DQN。我会提供教材，请先分析教材，再先确定根目标，画完整问题树，等我画完后按依赖顺序逐个教学。每完成一个知识单元，请把完整讲解整理成 Obsidian 笔记，并把我提出的疑问放到对应知识章节。
 
 You can also use short controls during a lesson: “继续”, “慢一点”, “直接讲”, “举例”, “再难一点”, “先做题”, or “总结”.
 
@@ -96,6 +106,6 @@ If the skill is not listed:
 
 ## Version and validation
 
-Version: 0.2.0 — adds Obsidian note generation and in-context learner-question integration.
+Version: 0.3.0 — goal-driven recursive teaching, redraw gate, dependency-ordered notes and natural Chinese language.
 
 Structural checks and repository consistency checks are included. Actual note creation, safe merge behavior, and Skill discovery still need to be tested in the user's local Obsidian/OpenCode environment; see tests/VALIDATION_STATUS.md.
