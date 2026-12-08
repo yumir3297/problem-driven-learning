@@ -10,8 +10,7 @@ Start from a concrete goal and show a complete scoped problem tree **before** te
 - [Copyable DeepSeek system prompt](integrations/obsidian/deepseek-system-prompt.md)
 - [Goal map and Canvas contract](references/goal-problem-map.md)
 - [Natural teaching language](references/natural-teaching-language.md)
-- [Computer organization example](examples/computer-organization/00%20学习总览.md)
-- [COAS 2026 — a real course run](examples/coas-2026/00%20学习总览.md) — 24 nodes, 8 branches, notes derived from named slides, with the source comparison behind each question
+- The computer organization example and COAS 2026 course run have moved to the learner's separate private coursework repository. This repository retains the reusable teaching skill and sample lesson.
 
 ## What it does
 
