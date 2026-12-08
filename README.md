@@ -11,6 +11,7 @@ Start from a concrete goal and show a complete scoped problem tree **before** te
 - [Goal map and Canvas contract](references/goal-problem-map.md)
 - [Natural teaching language](references/natural-teaching-language.md)
 - [Computer organization example](examples/computer-organization/00%20学习总览.md)
+- [COAS 2026 — a real course run](examples/coas-2026/00%20学习总览.md) — 24 nodes, 8 branches, notes derived from named slides, with the source comparison behind each question
 
 ## What it does
 
